@@ -1,0 +1,11 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+var library_js_1 = require("./library.js");
+var store = [];
+var l1 = new library_js_1.LibraryItem(1, "ruba", true);
+var l2 = new library_js_1.DigitalResearchPaper(2, "shree", true, "https://www.example.com/");
+store.push(l1);
+l1.getDetails();
+store.push(l2);
+l2.getDetails();
+(0, library_js_1.countAvailableItems)(store);
